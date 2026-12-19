@@ -1,8 +1,43 @@
 ﻿{
     "type":  "FeatureCollection",
-    "generated_at_utc":  "2026-12-19T20:24:44Z",
+    "generated_at_utc":  "2026-12-19T20:25:44Z",
     "source_map_url":  "https://earthquake.usgs.gov/earthquakes/map/?extent=14.64737,-144.22852\u0026extent=56.31654,-45.79102\u0026range=week\u0026magnitude=all",
     "features":  [
+                     {
+                         "type":  "Feature",
+                         "id":  "nc75480776",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -121.498001098633,
+                                                              36.913501739502,
+                                                              3.29
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "nc75480776",
+                                            "time_utc":  "2026-12-19T20:23:08Z",
+                                            "time_et":  "2026-12-19T15:23:08-05:00",
+                                            "updated_utc":  "2026-12-19T20:24:46Z",
+                                            "magnitude":  "1.2",
+                                            "magnitude_raw":  1.23,
+                                            "place":  "8 km NNE of San Juan Bautista, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "3.3",
+                                            "depth_km_raw":  3.29,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  23,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.2 - 8 km NNE of San Juan Bautista, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480776",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75480776\u0026format=geojson"
+                                        }
+                     },
                      {
                          "type":  "Feature",
                          "id":  "us7000u7bd",
@@ -33146,41 +33181,6 @@
                                             "title":  "M 1.6 - 58 km S of Whites City, New Mexico",
                                             "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ykwlir",
                                             "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026ykwlir\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "uw714148492",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -122.3775,
-                                                              47.4618333333333,
-                                                              25.14
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "uw714148492",
-                                            "time_utc":  "2026-12-12T20:25:10Z",
-                                            "time_et":  "2026-12-12T15:25:10-05:00",
-                                            "updated_utc":  "2026-12-14T19:33:21Z",
-                                            "magnitude":  "1.1",
-                                            "magnitude_raw":  1.13,
-                                            "place":  "2 km WSW of Burien, Washington",
-                                            "country":  "United States of America",
-                                            "depth_km":  "25.1",
-                                            "depth_km_raw":  25.14,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  20,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.1 - 2 km WSW of Burien, Washington",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/uw714148492",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=uw714148492\u0026format=geojson"
                                         }
                      }
                  ]
