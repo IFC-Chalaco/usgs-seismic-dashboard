@@ -1,8 +1,43 @@
 ﻿{
     "type":  "FeatureCollection",
-    "generated_at_utc":  "2026-12-20T01:58:10Z",
+    "generated_at_utc":  "2026-12-20T01:59:09Z",
     "source_map_url":  "https://earthquake.usgs.gov/earthquakes/map/?extent=14.64737,-144.22852\u0026extent=56.31654,-45.79102\u0026range=week\u0026magnitude=all",
     "features":  [
+                     {
+                         "type":  "Feature",
+                         "id":  "ci41592576",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -116.22017,
+                                                              33.347,
+                                                              11.13
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "ci41592576",
+                                            "time_utc":  "2026-12-20T01:56:24Z",
+                                            "time_et":  "2026-12-19T20:56:24-05:00",
+                                            "updated_utc":  "2026-12-20T01:58:27Z",
+                                            "magnitude":  "1.1",
+                                            "magnitude_raw":  1.08,
+                                            "place":  "17 km SW of Oasis, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "11.1",
+                                            "depth_km_raw":  11.13,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  18,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.1 - 17 km SW of Oasis, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592576",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41592576\u0026format=geojson"
+                                        }
+                     },
                      {
                          "type":  "Feature",
                          "id":  "nc75480871",
@@ -32936,41 +32971,6 @@
                                             "title":  "M 0.2 - 8 km WNW of Cobb, CA",
                                             "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477521",
                                             "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75477521\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "nc75477516",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -122.767501831055,
-                                                              38.789665222168,
-                                                              1.46
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "nc75477516",
-                                            "time_utc":  "2026-12-13T01:58:07Z",
-                                            "time_et":  "2026-12-12T20:58:07-05:00",
-                                            "updated_utc":  "2026-12-13T02:01:36Z",
-                                            "magnitude":  "1.7",
-                                            "magnitude_raw":  1.68,
-                                            "place":  "2 km NW of The Geysers, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "1.5",
-                                            "depth_km_raw":  1.46,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "automatic",
-                                            "tsunami":  0,
-                                            "significance":  43,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.7 - 2 km NW of The Geysers, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477516",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75477516\u0026format=geojson"
                                         }
                      }
                  ]
