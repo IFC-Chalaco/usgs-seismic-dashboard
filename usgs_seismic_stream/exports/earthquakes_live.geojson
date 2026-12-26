@@ -1,8 +1,43 @@
 ﻿{
     "type":  "FeatureCollection",
-    "generated_at_utc":  "2026-12-26T10:30:41Z",
+    "generated_at_utc":  "2026-12-26T10:31:40Z",
     "source_map_url":  "https://earthquake.usgs.gov/earthquakes/map/?extent=14.64737,-144.22852\u0026extent=56.31654,-45.79102\u0026range=week\u0026magnitude=all",
     "features":  [
+                     {
+                         "type":  "Feature",
+                         "id":  "ci41380671",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -116.10783,
+                                                              33.24483,
+                                                              7.32
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "ci41380671",
+                                            "time_utc":  "2026-12-26T10:28:58Z",
+                                            "time_et":  "2026-12-26T05:28:58-05:00",
+                                            "updated_utc":  "2026-12-26T10:31:03Z",
+                                            "magnitude":  "1.0",
+                                            "magnitude_raw":  1.04,
+                                            "place":  "12 km N of Ocotillo Wells, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "7.3",
+                                            "depth_km_raw":  7.32,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  17,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.0 - 12 km N of Ocotillo Wells, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380671",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41380671\u0026format=geojson"
+                                        }
+                     },
                      {
                          "type":  "Feature",
                          "id":  "ci41380663",
@@ -79,29 +114,29 @@
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -89.4778366088867,
-                                                              36.2459983825684,
-                                                              10.24
+                                                              -89.4778333333333,
+                                                              36.2438333333333,
+                                                              9.91
                                                           ]
                                       },
                          "properties":  {
                                             "id":  "nm60629736",
                                             "time_utc":  "2026-12-26T10:10:51Z",
                                             "time_et":  "2026-12-26T05:10:51-05:00",
-                                            "updated_utc":  "2026-12-26T10:28:56Z",
+                                            "updated_utc":  "2026-12-26T10:31:05Z",
                                             "magnitude":  "3.7",
-                                            "magnitude_raw":  3.73,
+                                            "magnitude_raw":  3.7,
                                             "place":  "2 km SSE of Ridgely, Tennessee",
                                             "country":  "United States of America",
-                                            "depth_km":  "10.2",
-                                            "depth_km_raw":  10.24,
-                                            "felt_reports":  47,
+                                            "depth_km":  "9.9",
+                                            "depth_km_raw":  9.91,
+                                            "felt_reports":  56,
                                             "cdi":  5.3,
                                             "mmi":  4.727,
                                             "alert":  null,
                                             "status":  "reviewed",
                                             "tsunami":  0,
-                                            "significance":  239,
+                                            "significance":  240,
                                             "event_type":  "earthquake",
                                             "title":  "M 3.7 - 2 km SSE of Ridgely, Tennessee",
                                             "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736",
