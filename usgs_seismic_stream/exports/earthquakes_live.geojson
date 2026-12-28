@@ -1,41 +1,461 @@
 ﻿{
     "type":  "FeatureCollection",
-    "generated_at_utc":  "2026-12-28T03:27:19Z",
+    "generated_at_utc":  "2026-12-28T07:27:30Z",
     "source_map_url":  "https://earthquake.usgs.gov/earthquakes/map/?extent=14.64737,-144.22852\u0026extent=56.31654,-45.79102\u0026range=week\u0026magnitude=all",
     "features":  [
                      {
                          "type":  "Feature",
-                         "id":  "ci41381359",
+                         "id":  "nc75485026",
                          "geometry":  {
                                           "type":  "Point",
                                           "coordinates":  [
-                                                              -117.101,
-                                                              34.01983,
-                                                              10.86
+                                                              -121.948165893555,
+                                                              37.7786674499512,
+                                                              -0.05
                                                           ]
                                       },
                          "properties":  {
-                                            "id":  "ci41381359",
-                                            "time_utc":  "2026-12-28T03:24:19Z",
-                                            "time_et":  "2026-12-27T22:24:19-05:00",
-                                            "updated_utc":  "2026-12-28T03:26:23Z",
-                                            "magnitude":  "1.3",
-                                            "magnitude_raw":  1.3,
-                                            "place":  "6 km WSW of Yucaipa, CA",
+                                            "id":  "nc75485026",
+                                            "time_utc":  "2026-12-28T06:53:18Z",
+                                            "time_et":  "2026-12-28T01:53:18-05:00",
+                                            "updated_utc":  "2026-12-28T06:54:54Z",
+                                            "magnitude":  "1.0",
+                                            "magnitude_raw":  1.01,
+                                            "place":  "3 km E of San Ramon, CA",
                                             "country":  "United States of America",
-                                            "depth_km":  "10.9",
-                                            "depth_km_raw":  10.86,
+                                            "depth_km":  "-0.1",
+                                            "depth_km_raw":  -0.05,
                                             "felt_reports":  null,
                                             "cdi":  null,
                                             "mmi":  null,
                                             "alert":  null,
                                             "status":  "automatic",
                                             "tsunami":  0,
-                                            "significance":  26,
+                                            "significance":  16,
                                             "event_type":  "earthquake",
-                                            "title":  "M 1.3 - 6 km WSW of Yucaipa, CA",
+                                            "title":  "M 1.0 - 3 km E of San Ramon, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485026",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75485026\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "ci41381407",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -117.236,
+                                                              35.22333,
+                                                              1.06
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "ci41381407",
+                                            "time_utc":  "2026-12-28T06:38:35Z",
+                                            "time_et":  "2026-12-28T01:38:35-05:00",
+                                            "updated_utc":  "2026-12-28T06:41:57Z",
+                                            "magnitude":  "1.1",
+                                            "magnitude_raw":  1.07,
+                                            "place":  "40 km ESE of Johannesburg, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "1.1",
+                                            "depth_km_raw":  1.06,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  18,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.1 - 40 km ESE of Johannesburg, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381407",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41381407\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "nn00928652",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -119.049,
+                                                              39.1545,
+                                                              9.4407
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "nn00928652",
+                                            "time_utc":  "2026-12-28T06:35:46Z",
+                                            "time_et":  "2026-12-28T01:35:46-05:00",
+                                            "updated_utc":  "2026-12-28T06:37:57Z",
+                                            "magnitude":  "2.0",
+                                            "magnitude_raw":  1.99,
+                                            "place":  "21 km NNE of Yerington, Nevada",
+                                            "country":  "United States of America",
+                                            "depth_km":  "9.4",
+                                            "depth_km_raw":  9.4407,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  61,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 2.0 - 21 km NNE of Yerington, Nevada",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928652",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nn00928652\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "ci41381399",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -116.76117,
+                                                              33.29917,
+                                                              11.36
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "ci41381399",
+                                            "time_utc":  "2026-12-28T05:49:34Z",
+                                            "time_et":  "2026-12-28T00:49:34-05:00",
+                                            "updated_utc":  "2026-12-28T05:52:55Z",
+                                            "magnitude":  "1.0",
+                                            "magnitude_raw":  0.65,
+                                            "place":  "6 km N of Lake Henshaw, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "11.4",
+                                            "depth_km_raw":  11.36,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  6,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 0.7 - 6 km N of Lake Henshaw, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381399",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41381399\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "ci41381391",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -116.02617,
+                                                              33.04167,
+                                                              2.73
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "ci41381391",
+                                            "time_utc":  "2026-12-28T05:31:44Z",
+                                            "time_et":  "2026-12-28T00:31:44-05:00",
+                                            "updated_utc":  "2026-12-28T05:35:04Z",
+                                            "magnitude":  "1.0",
+                                            "magnitude_raw":  1,
+                                            "place":  "15 km SE of Ocotillo Wells, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "2.7",
+                                            "depth_km_raw":  2.73,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  15,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.0 - 15 km SE of Ocotillo Wells, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381391",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41381391\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "nc75485016",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -121.955001831055,
+                                                              37.7941665649414,
+                                                              6.26
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "nc75485016",
+                                            "time_utc":  "2026-12-28T05:28:19Z",
+                                            "time_et":  "2026-12-28T00:28:19-05:00",
+                                            "updated_utc":  "2026-12-28T05:29:55Z",
+                                            "magnitude":  "1.7",
+                                            "magnitude_raw":  1.65,
+                                            "place":  "3 km NE of San Ramon, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "6.3",
+                                            "depth_km_raw":  6.26,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  42,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.7 - 3 km NE of San Ramon, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485016",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75485016\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "nc75485006",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -120.611000061035,
+                                                              36.0486679077148,
+                                                              3.2
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "nc75485006",
+                                            "time_utc":  "2026-12-28T05:19:14Z",
+                                            "time_et":  "2026-12-28T00:19:14-05:00",
+                                            "updated_utc":  "2026-12-28T05:24:16Z",
+                                            "magnitude":  "1.9",
+                                            "magnitude_raw":  1.85,
+                                            "place":  "23 km NW of Parkfield, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "3.2",
+                                            "depth_km_raw":  3.2,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  53,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.9 - 23 km NW of Parkfield, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485006",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75485006\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "ci41381383",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -116.78533,
+                                                              34.00833,
+                                                              13.99
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "ci41381383",
+                                            "time_utc":  "2026-12-28T04:36:05Z",
+                                            "time_et":  "2026-12-27T23:36:05-05:00",
+                                            "updated_utc":  "2026-12-28T04:39:31Z",
+                                            "magnitude":  "1.0",
+                                            "magnitude_raw":  0.76,
+                                            "place":  "10 km N of Cabazon, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "14.0",
+                                            "depth_km_raw":  13.99,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  9,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 0.8 - 10 km N of Cabazon, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381383",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41381383\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "ci41381375",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -115.7335,
+                                                              32.6455,
+                                                              6.1
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "ci41381375",
+                                            "time_utc":  "2026-12-28T04:18:32Z",
+                                            "time_et":  "2026-12-27T23:18:32-05:00",
+                                            "updated_utc":  "2026-12-28T04:21:55Z",
+                                            "magnitude":  "1.3",
+                                            "magnitude_raw":  1.27,
+                                            "place":  "16 km WNW of Progreso, B.C., MX",
+                                            "country":  "United States of America",
+                                            "depth_km":  "6.1",
+                                            "depth_km_raw":  6.1,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  25,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.3 - 16 km WNW of Progreso, B.C., MX",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381375",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41381375\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "nc75484991",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -121.457664489746,
+                                                              36.8446655273438,
+                                                              4.68
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "nc75484991",
+                                            "time_utc":  "2026-12-28T03:30:21Z",
+                                            "time_et":  "2026-12-27T22:30:21-05:00",
+                                            "updated_utc":  "2026-12-28T03:32:00Z",
+                                            "magnitude":  "1.3",
+                                            "magnitude_raw":  1.34,
+                                            "place":  "5 km W of Hollister, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "4.7",
+                                            "depth_km_raw":  4.68,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  28,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.3 - 5 km W of Hollister, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484991",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75484991\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "ci41381367",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -118.4975,
+                                                              33.852,
+                                                              10.99
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "ci41381367",
+                                            "time_utc":  "2026-12-28T03:27:16Z",
+                                            "time_et":  "2026-12-27T22:27:16-05:00",
+                                            "updated_utc":  "2026-12-28T03:30:51Z",
+                                            "magnitude":  "1.5",
+                                            "magnitude_raw":  1.54,
+                                            "place":  "9 km WSW of Manhattan Beach, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "11.0",
+                                            "depth_km_raw":  10.99,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  36,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.5 - 9 km WSW of Manhattan Beach, CA",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381367",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41381367\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "ci41381359",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -117.10283,
+                                                              34.0225,
+                                                              10.95
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "ci41381359",
+                                            "time_utc":  "2026-12-28T03:24:19Z",
+                                            "time_et":  "2026-12-27T22:24:19-05:00",
+                                            "updated_utc":  "2026-12-28T03:27:51Z",
+                                            "magnitude":  "1.1",
+                                            "magnitude_raw":  1.13,
+                                            "place":  "6 km WSW of Yucaipa, CA",
+                                            "country":  "United States of America",
+                                            "depth_km":  "11.0",
+                                            "depth_km_raw":  10.95,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "automatic",
+                                            "tsunami":  0,
+                                            "significance":  20,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.1 - 6 km WSW of Yucaipa, CA",
                                             "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41381359",
                                             "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41381359\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "pr71542363",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -66.8983333333333,
+                                                              17.9408333333333,
+                                                              13.17
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "pr71542363",
+                                            "time_utc":  "2026-12-28T03:11:39Z",
+                                            "time_et":  "2026-12-27T22:11:39-05:00",
+                                            "updated_utc":  "2026-12-28T03:30:38Z",
+                                            "magnitude":  "2.4",
+                                            "magnitude_raw":  2.42,
+                                            "place":  "3 km SSE of Guánica, Puerto Rico",
+                                            "country":  "Puerto Rico",
+                                            "depth_km":  "13.2",
+                                            "depth_km_raw":  13.17,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "reviewed",
+                                            "tsunami":  0,
+                                            "significance":  90,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 2.4 - 3 km SSE of Guánica, Puerto Rico",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542363",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71542363\u0026format=geojson"
                                         }
                      },
                      {
@@ -88,7 +508,7 @@
                                             "id":  "nc75484981",
                                             "time_utc":  "2026-12-28T03:07:39Z",
                                             "time_et":  "2026-12-27T22:07:39-05:00",
-                                            "updated_utc":  "2026-12-28T03:25:17Z",
+                                            "updated_utc":  "2026-12-28T03:37:22Z",
                                             "magnitude":  "2.4",
                                             "magnitude_raw":  2.39,
                                             "place":  "5 km W of Hollister, CA",
@@ -718,14 +1138,14 @@
                                             "id":  "nc75484906",
                                             "time_utc":  "2026-12-28T00:25:09Z",
                                             "time_et":  "2026-12-27T19:25:09-05:00",
-                                            "updated_utc":  "2026-12-28T01:53:39Z",
+                                            "updated_utc":  "2026-12-28T05:17:53Z",
                                             "magnitude":  "2.5",
                                             "magnitude_raw":  2.54,
                                             "place":  "2 km NE of San Ramon, CA",
                                             "country":  "United States of America",
                                             "depth_km":  "8.7",
                                             "depth_km_raw":  8.67,
-                                            "felt_reports":  11,
+                                            "felt_reports":  12,
                                             "cdi":  3.1,
                                             "mmi":  null,
                                             "alert":  null,
@@ -1453,14 +1873,14 @@
                                             "id":  "nc75484811",
                                             "time_utc":  "2026-12-27T20:47:09Z",
                                             "time_et":  "2026-12-27T15:47:09-05:00",
-                                            "updated_utc":  "2026-12-28T02:55:01Z",
+                                            "updated_utc":  "2026-12-28T07:14:23Z",
                                             "magnitude":  "3.4",
                                             "magnitude_raw":  3.4,
                                             "place":  "12 km WSW of Rio Dell, CA",
                                             "country":  "United States of America",
                                             "depth_km":  "27.7",
                                             "depth_km_raw":  27.7,
-                                            "felt_reports":  16,
+                                            "felt_reports":  17,
                                             "cdi":  3.1,
                                             "mmi":  null,
                                             "alert":  null,
@@ -2643,20 +3063,20 @@
                                             "id":  "nc75484716",
                                             "time_utc":  "2026-12-27T13:40:57Z",
                                             "time_et":  "2026-12-27T08:40:57-05:00",
-                                            "updated_utc":  "2026-12-28T00:32:45Z",
+                                            "updated_utc":  "2026-12-28T05:16:10Z",
                                             "magnitude":  "2.6",
                                             "magnitude_raw":  2.62,
                                             "place":  "3 km NE of San Ramon, CA",
                                             "country":  "United States of America",
                                             "depth_km":  "8.2",
                                             "depth_km_raw":  8.16,
-                                            "felt_reports":  4,
+                                            "felt_reports":  5,
                                             "cdi":  2,
                                             "mmi":  null,
                                             "alert":  null,
                                             "status":  "automatic",
                                             "tsunami":  0,
-                                            "significance":  106,
+                                            "significance":  107,
                                             "event_type":  "earthquake",
                                             "title":  "M 2.6 - 3 km NE of San Ramon, CA",
                                             "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484716",
@@ -5290,6 +5710,41 @@
                      },
                      {
                          "type":  "Feature",
+                         "id":  "tx2026zkrhox",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -104.355,
+                                                              31.669,
+                                                              6.3818
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "tx2026zkrhox",
+                                            "time_utc":  "2026-12-26T21:55:32Z",
+                                            "time_et":  "2026-12-26T16:55:32-05:00",
+                                            "updated_utc":  "2026-12-28T07:17:29Z",
+                                            "magnitude":  "2.1",
+                                            "magnitude_raw":  2.1,
+                                            "place":  "56 km S of Whites City, New Mexico",
+                                            "country":  "United States of America",
+                                            "depth_km":  "6.4",
+                                            "depth_km_raw":  6.3818,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "reviewed",
+                                            "tsunami":  0,
+                                            "significance":  68,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 2.1 - 56 km S of Whites City, New Mexico",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zkrhox",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026zkrhox\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
                          "id":  "nc75484451",
                          "geometry":  {
                                           "type":  "Point",
@@ -5426,6 +5881,41 @@
                                             "title":  "M 2.2 - 5 km SSE of Indios, Puerto Rico",
                                             "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542253",
                                             "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71542253\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "tx2026zkocky",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -104.294,
+                                                              31.663,
+                                                              7.3816
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "tx2026zkocky",
+                                            "time_utc":  "2026-12-26T20:19:02Z",
+                                            "time_et":  "2026-12-26T15:19:02-05:00",
+                                            "updated_utc":  "2026-12-28T07:02:21Z",
+                                            "magnitude":  "2.1",
+                                            "magnitude_raw":  2.1,
+                                            "place":  "57 km S of Whites City, New Mexico",
+                                            "country":  "United States of America",
+                                            "depth_km":  "7.4",
+                                            "depth_km_raw":  7.3816,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "reviewed",
+                                            "tsunami":  0,
+                                            "significance":  68,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 2.1 - 57 km S of Whites City, New Mexico",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zkocky",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026zkocky\u0026format=geojson"
                                         }
                      },
                      {
@@ -6668,14 +7158,14 @@
                                             "id":  "nm60629736",
                                             "time_utc":  "2026-12-26T10:10:51Z",
                                             "time_et":  "2026-12-26T05:10:51-05:00",
-                                            "updated_utc":  "2026-12-28T01:44:32Z",
+                                            "updated_utc":  "2026-12-28T06:48:06Z",
                                             "magnitude":  "3.7",
                                             "magnitude_raw":  3.67,
                                             "place":  "2 km SSE of Ridgely, Tennessee",
                                             "country":  "United States of America",
                                             "depth_km":  "9.9",
                                             "depth_km_raw":  9.89,
-                                            "felt_reports":  286,
+                                            "felt_reports":  287,
                                             "cdi":  4.5,
                                             "mmi":  4.809,
                                             "alert":  null,
@@ -11870,6 +12360,41 @@
                      },
                      {
                          "type":  "Feature",
+                         "id":  "tx2026zhpetf",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -104.138,
+                                                              31.562,
+                                                              7.074
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "tx2026zhpetf",
+                                            "time_utc":  "2026-12-25T05:38:28Z",
+                                            "time_et":  "2026-12-25T00:38:28-05:00",
+                                            "updated_utc":  "2026-12-28T07:10:19Z",
+                                            "magnitude":  "2.1",
+                                            "magnitude_raw":  2.1,
+                                            "place":  "42 km NW of Toyah, Texas",
+                                            "country":  "United States of America",
+                                            "depth_km":  "7.1",
+                                            "depth_km_raw":  7.074,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "reviewed",
+                                            "tsunami":  0,
+                                            "significance":  68,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 2.1 - 42 km NW of Toyah, Texas",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zhpetf",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026zhpetf\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
                          "id":  "nn00928571",
                          "geometry":  {
                                           "type":  "Point",
@@ -16626,6 +17151,41 @@
                                             "title":  "M 1.1 - 6 km NW of The Geysers, CA",
                                             "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75483276",
                                             "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75483276\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "tx2026zfqqpv",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -104.427,
+                                                              31.653,
+                                                              6.3049
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "tx2026zfqqpv",
+                                            "time_utc":  "2026-12-24T04:13:55Z",
+                                            "time_et":  "2026-12-23T23:13:55-05:00",
+                                            "updated_utc":  "2026-12-28T07:24:08Z",
+                                            "magnitude":  "1.9",
+                                            "magnitude_raw":  1.9,
+                                            "place":  "58 km S of Whites City, New Mexico",
+                                            "country":  "United States of America",
+                                            "depth_km":  "6.3",
+                                            "depth_km_raw":  6.3049,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "reviewed",
+                                            "tsunami":  0,
+                                            "significance":  56,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.9 - 58 km S of Whites City, New Mexico",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zfqqpv",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026zfqqpv\u0026format=geojson"
                                         }
                      },
                      {
@@ -30276,671 +30836,6 @@
                                             "title":  "M 0.4 - 3 km WSW of Anza, CA",
                                             "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592976",
                                             "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41592976\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "ci41592968",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -116.70333,
-                                                              33.53667,
-                                                              6.36
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "ci41592968",
-                                            "time_utc":  "2026-12-21T07:10:39Z",
-                                            "time_et":  "2026-12-21T02:10:39-05:00",
-                                            "updated_utc":  "2026-12-21T14:27:40Z",
-                                            "magnitude":  "1.0",
-                                            "magnitude_raw":  0.32,
-                                            "place":  "3 km SW of Anza, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "6.4",
-                                            "depth_km_raw":  6.36,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  2,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 0.3 - 3 km SW of Anza, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592968",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41592968\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "uu80168241",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -111.031666666667,
-                                                              44.4706666666667,
-                                                              12.92
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "uu80168241",
-                                            "time_utc":  "2026-12-21T07:04:07Z",
-                                            "time_et":  "2026-12-21T02:04:07-05:00",
-                                            "updated_utc":  "2026-12-21T17:52:58Z",
-                                            "magnitude":  "1.0",
-                                            "magnitude_raw":  0.48,
-                                            "place":  "22 km SSE of West Yellowstone, Montana",
-                                            "country":  "United States of America",
-                                            "depth_km":  "12.9",
-                                            "depth_km_raw":  12.92,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  4,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 0.5 - 22 km SSE of West Yellowstone, Montana",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168241",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=uu80168241\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "nc75481461",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -122.807830810547,
-                                                              38.7936668395996,
-                                                              2.86
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "nc75481461",
-                                            "time_utc":  "2026-12-21T07:01:48Z",
-                                            "time_et":  "2026-12-21T02:01:48-05:00",
-                                            "updated_utc":  "2026-12-21T07:03:21Z",
-                                            "magnitude":  "1.2",
-                                            "magnitude_raw":  1.22,
-                                            "place":  "5 km WNW of The Geysers, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "2.9",
-                                            "depth_km_raw":  2.86,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "automatic",
-                                            "tsunami":  0,
-                                            "significance":  23,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.2 - 5 km WNW of The Geysers, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481461",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75481461\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "ci41592960",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -118.83783,
-                                                              34.07483,
-                                                              14.71
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "ci41592960",
-                                            "time_utc":  "2026-12-21T06:46:06Z",
-                                            "time_et":  "2026-12-21T01:46:06-05:00",
-                                            "updated_utc":  "2026-12-21T16:23:16Z",
-                                            "magnitude":  "1.5",
-                                            "magnitude_raw":  1.49,
-                                            "place":  "8 km NNW of Malibu, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "14.7",
-                                            "depth_km_raw":  14.71,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  34,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.5 - 8 km NNW of Malibu, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592960",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41592960\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "uw714151082",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -121.823666666667,
-                                                              47.2966666666667,
-                                                              17.23
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "uw714151082",
-                                            "time_utc":  "2026-12-21T06:43:11Z",
-                                            "time_et":  "2026-12-21T01:43:11-05:00",
-                                            "updated_utc":  "2026-12-21T17:38:24Z",
-                                            "magnitude":  "1.6",
-                                            "magnitude_raw":  1.58,
-                                            "place":  "13 km ESE of Ravensdale, Washington",
-                                            "country":  "United States of America",
-                                            "depth_km":  "17.2",
-                                            "depth_km_raw":  17.23,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  38,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.6 - 13 km ESE of Ravensdale, Washington",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/uw714151082",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=uw714151082\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "nc75481456",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -122.8125,
-                                                              38.8093338012695,
-                                                              1.99
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "nc75481456",
-                                            "time_utc":  "2026-12-21T06:23:55Z",
-                                            "time_et":  "2026-12-21T01:23:55-05:00",
-                                            "updated_utc":  "2026-12-21T06:25:32Z",
-                                            "magnitude":  "1.5",
-                                            "magnitude_raw":  1.54,
-                                            "place":  "6 km NW of The Geysers, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "2.0",
-                                            "depth_km_raw":  1.99,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "automatic",
-                                            "tsunami":  0,
-                                            "significance":  36,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.5 - 6 km NW of The Geysers, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481456",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75481456\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "tx2026zahssn",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -101.127,
-                                                              32.491,
-                                                              8.0811
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "tx2026zahssn",
-                                            "time_utc":  "2026-12-21T06:21:58Z",
-                                            "time_et":  "2026-12-21T01:21:58-05:00",
-                                            "updated_utc":  "2026-12-21T10:09:55Z",
-                                            "magnitude":  "1.4",
-                                            "magnitude_raw":  1.4,
-                                            "place":  "18 km NW of Westbrook, Texas",
-                                            "country":  "United States of America",
-                                            "depth_km":  "8.1",
-                                            "depth_km_raw":  8.0811,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  30,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.4 - 18 km NW of Westbrook, Texas",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zahssn",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026zahssn\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "ci41592952",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -116.70583,
-                                                              33.53667,
-                                                              6.39
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "ci41592952",
-                                            "time_utc":  "2026-12-21T06:12:53Z",
-                                            "time_et":  "2026-12-21T01:12:53-05:00",
-                                            "updated_utc":  "2026-12-21T14:28:39Z",
-                                            "magnitude":  "1.0",
-                                            "magnitude_raw":  0.44,
-                                            "place":  "4 km SW of Anza, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "6.4",
-                                            "depth_km_raw":  6.39,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  3,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 0.4 - 4 km SW of Anza, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592952",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41592952\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "ci41592944",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -116.5045,
-                                                              33.51533,
-                                                              13.09
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "ci41592944",
-                                            "time_utc":  "2026-12-21T05:38:33Z",
-                                            "time_et":  "2026-12-21T00:38:33-05:00",
-                                            "updated_utc":  "2026-12-21T14:23:16Z",
-                                            "magnitude":  "1.0",
-                                            "magnitude_raw":  0.48,
-                                            "place":  "16 km ESE of Anza, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "13.1",
-                                            "depth_km_raw":  13.09,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  4,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 0.5 - 16 km ESE of Anza, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592944",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41592944\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "ci41592936",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -117.1235,
-                                                              34.03733,
-                                                              10.04
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "ci41592936",
-                                            "time_utc":  "2026-12-21T05:09:16Z",
-                                            "time_et":  "2026-12-21T00:09:16-05:00",
-                                            "updated_utc":  "2026-12-21T14:28:54Z",
-                                            "magnitude":  "1.0",
-                                            "magnitude_raw":  0.68,
-                                            "place":  "4 km SSE of Mentone, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "10.0",
-                                            "depth_km_raw":  10.04,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  7,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 0.7 - 4 km SSE of Mentone, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592936",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41592936\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "tx2026zaerxx",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -98.293,
-                                                              28.898,
-                                                              8.0933
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "tx2026zaerxx",
-                                            "time_utc":  "2026-12-21T04:50:31Z",
-                                            "time_et":  "2026-12-20T23:50:31-05:00",
-                                            "updated_utc":  "2026-12-21T10:43:12Z",
-                                            "magnitude":  "1.4",
-                                            "magnitude_raw":  1.4,
-                                            "place":  "19 km ESE of Pleasanton, Texas",
-                                            "country":  "United States of America",
-                                            "depth_km":  "8.1",
-                                            "depth_km_raw":  8.0933,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  30,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.4 - 19 km ESE of Pleasanton, Texas",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zaerxx",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026zaerxx\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "nc75481446",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -122.759162902832,
-                                                              38.7933349609375,
-                                                              0.84
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "nc75481446",
-                                            "time_utc":  "2026-12-21T04:18:45Z",
-                                            "time_et":  "2026-12-20T23:18:45-05:00",
-                                            "updated_utc":  "2026-12-21T04:20:21Z",
-                                            "magnitude":  "1.0",
-                                            "magnitude_raw":  0.47,
-                                            "place":  "2 km N of The Geysers, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "0.8",
-                                            "depth_km_raw":  0.84,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "automatic",
-                                            "tsunami":  0,
-                                            "significance":  3,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 0.5 - 2 km N of The Geysers, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481446",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75481446\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "ci41592928",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -116.73967,
-                                                              33.48533,
-                                                              14.8
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "ci41592928",
-                                            "time_utc":  "2026-12-21T04:18:15Z",
-                                            "time_et":  "2026-12-20T23:18:15-05:00",
-                                            "updated_utc":  "2026-12-21T14:29:45Z",
-                                            "magnitude":  "1.0",
-                                            "magnitude_raw":  0.69,
-                                            "place":  "10 km SW of Anza, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "14.8",
-                                            "depth_km_raw":  14.8,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  7,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 0.7 - 10 km SW of Anza, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592928",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41592928\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "nc75481441",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -122.806663513184,
-                                                              38.835334777832,
-                                                              2.2
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "nc75481441",
-                                            "time_utc":  "2026-12-21T04:16:47Z",
-                                            "time_et":  "2026-12-20T23:16:47-05:00",
-                                            "updated_utc":  "2026-12-21T04:18:21Z",
-                                            "magnitude":  "1.0",
-                                            "magnitude_raw":  1.03,
-                                            "place":  "7 km WNW of Cobb, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "2.2",
-                                            "depth_km_raw":  2.2,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "automatic",
-                                            "tsunami":  0,
-                                            "significance":  16,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.0 - 7 km WNW of Cobb, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481441",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75481441\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "ci41592912",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -117.93267,
-                                                              33.259,
-                                                              11.71
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "ci41592912",
-                                            "time_utc":  "2026-12-21T04:13:16Z",
-                                            "time_et":  "2026-12-20T23:13:16-05:00",
-                                            "updated_utc":  "2026-12-21T16:03:06Z",
-                                            "magnitude":  "1.7",
-                                            "magnitude_raw":  1.66,
-                                            "place":  "32 km SW of Dana Point, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "11.7",
-                                            "depth_km_raw":  11.71,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  42,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.7 - 32 km SW of Dana Point, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592912",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41592912\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "tx2026zacwga",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -103.356,
-                                                              31.038,
-                                                              4.5618
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "tx2026zacwga",
-                                            "time_utc":  "2026-12-21T03:55:44Z",
-                                            "time_et":  "2026-12-20T22:55:44-05:00",
-                                            "updated_utc":  "2026-12-21T06:16:18Z",
-                                            "magnitude":  "2.3",
-                                            "magnitude_raw":  2.3,
-                                            "place":  "35 km SW of Coyanosa, Texas",
-                                            "country":  "United States of America",
-                                            "depth_km":  "4.6",
-                                            "depth_km_raw":  4.5618,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "reviewed",
-                                            "tsunami":  0,
-                                            "significance":  81,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 2.3 - 35 km SW of Coyanosa, Texas",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026zacwga",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026zacwga\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "nc75481426",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -122.767166137695,
-                                                              38.8256683349609,
-                                                              1.94
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "nc75481426",
-                                            "time_utc":  "2026-12-21T03:33:43Z",
-                                            "time_et":  "2026-12-20T22:33:43-05:00",
-                                            "updated_utc":  "2026-12-21T03:35:21Z",
-                                            "magnitude":  "1.5",
-                                            "magnitude_raw":  1.5,
-                                            "place":  "4 km W of Cobb, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "1.9",
-                                            "depth_km_raw":  1.94,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "automatic",
-                                            "tsunami":  0,
-                                            "significance":  35,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.5 - 4 km W of Cobb, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481426",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75481426\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "nc75481421",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -122.766830444336,
-                                                              38.8245010375977,
-                                                              1.66
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "nc75481421",
-                                            "time_utc":  "2026-12-21T03:33:34Z",
-                                            "time_et":  "2026-12-20T22:33:34-05:00",
-                                            "updated_utc":  "2026-12-21T03:35:12Z",
-                                            "magnitude":  "1.3",
-                                            "magnitude_raw":  1.27,
-                                            "place":  "4 km W of Cobb, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "1.7",
-                                            "depth_km_raw":  1.66,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "automatic",
-                                            "tsunami":  0,
-                                            "significance":  25,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.3 - 4 km W of Cobb, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481421",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75481421\u0026format=geojson"
-                                        }
-                     },
-                     {
-                         "type":  "Feature",
-                         "id":  "nc75481416",
-                         "geometry":  {
-                                          "type":  "Point",
-                                          "coordinates":  [
-                                                              -122.766670227051,
-                                                              38.8250007629395,
-                                                              1.69
-                                                          ]
-                                      },
-                         "properties":  {
-                                            "id":  "nc75481416",
-                                            "time_utc":  "2026-12-21T03:33:20Z",
-                                            "time_et":  "2026-12-20T22:33:20-05:00",
-                                            "updated_utc":  "2026-12-21T03:34:57Z",
-                                            "magnitude":  "1.1",
-                                            "magnitude_raw":  1.05,
-                                            "place":  "4 km W of Cobb, CA",
-                                            "country":  "United States of America",
-                                            "depth_km":  "1.7",
-                                            "depth_km_raw":  1.69,
-                                            "felt_reports":  null,
-                                            "cdi":  null,
-                                            "mmi":  null,
-                                            "alert":  null,
-                                            "status":  "automatic",
-                                            "tsunami":  0,
-                                            "significance":  17,
-                                            "event_type":  "earthquake",
-                                            "title":  "M 1.1 - 4 km W of Cobb, CA",
-                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481416",
-                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75481416\u0026format=geojson"
                                         }
                      }
                  ]
