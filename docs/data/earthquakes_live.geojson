@@ -1,6 +1,6 @@
 ﻿{
     "type":  "FeatureCollection",
-    "generated_at_utc":  "2026-12-29T16:54:34Z",
+    "generated_at_utc":  "2026-12-29T16:55:34Z",
     "source_map_url":  "https://earthquake.usgs.gov/earthquakes/map/?extent=14.64737,-144.22852\u0026extent=56.31654,-45.79102\u0026range=week\u0026magnitude=all",
     "features":  [
                      {
@@ -106,6 +106,41 @@
                                             "title":  "M 2.1 - 1 km ENE of Cholame, CA",
                                             "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485466",
                                             "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75485466\u0026format=geojson"
+                                        }
+                     },
+                     {
+                         "type":  "Feature",
+                         "id":  "mb90222503",
+                         "geometry":  {
+                                          "type":  "Point",
+                                          "coordinates":  [
+                                                              -112.077333333333,
+                                                              46.3018333333333,
+                                                              2.15
+                                                          ]
+                                      },
+                         "properties":  {
+                                            "id":  "mb90222503",
+                                            "time_utc":  "2026-12-29T14:48:53Z",
+                                            "time_et":  "2026-12-29T09:48:53-05:00",
+                                            "updated_utc":  "2026-12-29T16:54:21Z",
+                                            "magnitude":  "1.9",
+                                            "magnitude_raw":  1.87,
+                                            "place":  "7 km NNE of Boulder, Montana",
+                                            "country":  "United States of America",
+                                            "depth_km":  "2.2",
+                                            "depth_km_raw":  2.15,
+                                            "felt_reports":  null,
+                                            "cdi":  null,
+                                            "mmi":  null,
+                                            "alert":  null,
+                                            "status":  "reviewed",
+                                            "tsunami":  0,
+                                            "significance":  54,
+                                            "event_type":  "earthquake",
+                                            "title":  "M 1.9 - 7 km NNE of Boulder, Montana",
+                                            "detail_url":  "https://earthquake.usgs.gov/earthquakes/eventpage/mb90222503",
+                                            "detail_api":  "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=mb90222503\u0026format=geojson"
                                         }
                      },
                      {
